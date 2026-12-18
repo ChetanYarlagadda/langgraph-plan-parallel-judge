@@ -1,0 +1,401 @@
+───────────────────────── clean  No faults. Baseline. ─────────────────────────
+   0.02s  planner      start     attempt 1
+   4.26s  planner      ok        4 subtasks: Design the Rate Limiter 
+Architecture; Choose a Programming Language and Framework; Implement the Rate 
+Limiter Logic; Integrate with the Public REST API
+   4.27s  worker#1     start     attempt 1: Design the Rate Limiter 
+Architecture
+   4.43s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   4.60s  worker#3     start     attempt 1: Implement the Rate Limiter Logic
+   4.77s  worker#4     start     attempt 1: Integrate with the Public REST API
+   8.35s  worker#2     ok        1059 chars in 3.92s
+  12.01s  worker#1     ok        1338 chars in 7.74s
+  18.48s  worker#3     ok        1837 chars in 13.88s
+  22.24s  worker#4     ok        1157 chars in 17.47s
+  22.24s  judge        start     reviewing 4 answer(s)
+  26.10s  judge        accept    worker#1 score 5/5: Consider adding more 
+specific details about the Redis cluster configuration, such as the number of 
+nodes and r
+  26.10s  judge        accept    worker#2 score 5/5: Consider providing more 
+specific details about how Flask's asynchronous support will be utilized to 
+handle the
+  26.10s  judge        accept    worker#3 score 5/5: The implementation is 
+correct and properly tested, but consider adding more robust error handling and
+edge cas
+  26.10s  judge        accept    worker#4 score 5/5: Consider adding more 
+specific details about the API's expected format and the rate limiting 
+algorithm used.
+  26.10s  synthesizer  start     4 accepted, 0 rejected, 0 missing
+  36.92s  synthesizer  ok        final answer ready
+                            Subtasks (36.91s total)                            
+┌───┬───────────────────┬──────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask           │ outcome  │ attempts │ model       │ judge │ seconds │
+├───┼───────────────────┼──────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the Rate   │ accepted │ 1        │ llama3.2:3b │ 5/5   │ 7.7     │
+│   │ Limiter           │          │          │             │       │         │
+│   │ Architecture      │          │          │             │       │         │
+│ 2 │ Choose a          │ accepted │ 1        │ llama3.2:3b │ 5/5   │ 3.9     │
+│   │ Programming       │          │          │             │       │         │
+│   │ Language and      │          │          │             │       │         │
+│   │ Framework         │          │          │             │       │         │
+│ 3 │ Implement the     │ accepted │ 1        │ llama3.2:3b │ 5/5   │ 13.9    │
+│   │ Rate Limiter      │          │          │             │       │         │
+│   │ Logic             │          │          │             │       │         │
+│ 4 │ Integrate with    │ accepted │ 1        │ llama3.2:3b │ 5/5   │ 17.5    │
+│   │ the Public REST   │          │          │             │       │         │
+│   │ API               │          │          │             │       │         │
+└───┴───────────────────┴──────────┴──────────┴─────────────┴───────┴─────────┘
+───── flaky  Worker 2 fails twice, then works. Retries should recover it. ─────
+   0.01s  planner      start     attempt 1
+   3.63s  planner      ok        4 subtasks: Design the Rate Limiter 
+Architecture; Choose a Programming Language and Framework; Implement the Rate 
+Limiter Logic; Integrate with the Existing API and Test
+   3.64s  worker#1     start     attempt 1: Design the Rate Limiter 
+Architecture
+   3.80s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   3.80s  worker#2     error     AgentCrash: injected flaky failure (attempt 1)
+-> retrying (2 left)
+   3.80s  worker#3     start     attempt 1: Implement the Rate Limiter Logic
+   3.97s  worker#4     start     attempt 1: Integrate with the Existing API and
+Test
+   4.47s  worker#2     start     attempt 2: Choose a Programming Language and 
+Framework
+   4.47s  worker#2     error     AgentCrash: injected flaky failure (attempt 2)
+-> retrying (1 left)
+   5.08s  worker#2     start     attempt 3: Choose a Programming Language and 
+Framework
+   8.03s  worker#4     ok        1182 chars in 4.06s
+  12.36s  worker#3     ok        1407 chars in 8.55s
+  16.34s  worker#1     ok        1385 chars in 12.7s
+  19.65s  worker#2     ok        1127 chars in 14.56s
+  19.65s  judge        start     reviewing 4 answer(s)
+  24.59s  judge        accept    worker#1 score 5/5: Consider adding more 
+technical details about the Redis cluster configuration, such as the number of 
+nodes and 
+  24.59s  judge        accept    worker#2 score 5/5: Consider adding more 
+specific details about how you plan to implement rate limiting logic using 
+Python and Sta
+  24.59s  judge        accept    worker#3 score 5/5: The code is 
+well-structured and clearly implements the sliding window algorithm for rate 
+limiting. Consider ad
+  24.59s  judge        accept    worker#4 score 5/5: The answer provides a 
+clear and detailed plan for integrating the rate limiter with the existing API 
+and testi
+  24.59s  synthesizer  start     4 accepted, 0 rejected, 0 missing
+  33.06s  synthesizer  ok        final answer ready
+                            Subtasks (33.05s total)                            
+┌───┬──────────────┬───────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask      │ outcome       │ attempts │ model       │ judge │ seconds │
+├───┼──────────────┼───────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the   │ accepted      │ 1        │ llama3.2:3b │ 5/5   │ 12.7    │
+│   │ Rate Limiter │               │          │             │       │         │
+│   │ Architecture │               │          │             │       │         │
+│ 2 │ Choose a     │ recovered by  │ 3        │ llama3.2:3b │ 5/5   │ 14.6    │
+│   │ Programming  │ retry         │          │             │       │         │
+│   │ Language and │               │          │             │       │         │
+│   │ Framework    │               │          │             │       │         │
+│ 3 │ Implement    │ accepted      │ 1        │ llama3.2:3b │ 5/5   │ 8.6     │
+│   │ the Rate     │               │          │             │       │         │
+│   │ Limiter      │               │          │             │       │         │
+│   │ Logic        │               │          │             │       │         │
+│ 4 │ Integrate    │ accepted      │ 1        │ llama3.2:3b │ 5/5   │ 4.1     │
+│   │ with the     │               │          │             │       │         │
+│   │ Existing API │               │          │             │       │         │
+│   │ and Test     │               │          │             │       │         │
+└───┴──────────────┴───────────────┴──────────┴─────────────┴───────┴─────────┘
+──── crash  Worker 2 always crashes. The fallback model should take over. ─────
+   0.01s  planner      start     attempt 1
+   3.18s  planner      ok        4 subtasks: Design the Rate Limiter Algorithm;
+Implement the Rate Limiter in the API Gateway; Develop a Monitoring and 
+Alerting System; Conduct Security Audits and Compliance Checks
+   3.18s  worker#1     start     attempt 1: Design the Rate Limiter Algorithm
+   3.37s  worker#2     start     attempt 1: Implement the Rate Limiter in the 
+API Gateway
+   3.37s  worker#2     error     AgentCrash: injected crash (attempt 1) -> 
+retrying (2 left)
+   3.37s  worker#3     start     attempt 1: Develop a Monitoring and Alerting 
+System
+   3.54s  worker#4     start     attempt 1: Conduct Security Audits and 
+Compliance Checks
+   4.03s  worker#2     start     attempt 2: Implement the Rate Limiter in the 
+API Gateway
+   4.03s  worker#2     error     AgentCrash: injected crash (attempt 2) -> 
+retrying (1 left)
+   4.64s  worker#2     start     attempt 3: Implement the Rate Limiter in the 
+API Gateway
+   4.64s  worker#2     error     AgentCrash: injected crash (attempt 3)
+   4.64s  worker#2     fallback  3 attempts failed; trying fallback model 
+qwen3:4b
+   7.37s  worker#3     ok        1171 chars in 4.01s
+  11.14s  worker#4     ok        1376 chars in 7.6s
+  14.73s  worker#1     ok        1199 chars in 11.54s
+  34.64s  worker#2     failed    fallback failed too (TimeoutError: ); 
+continuing without this subtask
+  34.64s  judge        start     reviewing 4 answer(s)
+  45.64s  judge        accept    worker#1 score 5/5: The answer provides a 
+clear and well-structured explanation of the proposed rate limiter algorithm, 
+including 
+  45.64s  judge        accept    worker#3 score 5/5: Consider adding more 
+specific details on how the custom alerting rules are implemented and what 
+specific metri
+  45.64s  judge        accept    worker#4 score 5/5: The answer provides a 
+comprehensive list of security audits and compliance checks, covering GDPR, 
+PCI-DSS, OWA
+  45.64s  synthesizer  start     3 accepted, 0 rejected, 1 missing
+  53.20s  synthesizer  ok        final answer ready (with known gaps)
+                            Subtasks (53.19s total)                            
+┌───┬───────────────┬──────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask       │ outcome      │ attempts │ model       │ judge │ seconds │
+├───┼───────────────┼──────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the    │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 11.5    │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Algorithm     │              │          │             │       │         │
+│ 2 │ Implement the │ FAILED:      │ 3        │             │ -     │ 0.0     │
+│   │ Rate Limiter  │ missing from │          │             │       │         │
+│   │ in the API    │ answer       │          │             │       │         │
+│   │ Gateway       │              │          │             │       │         │
+│ 3 │ Develop a     │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 4.0     │
+│   │ Monitoring    │              │          │             │       │         │
+│   │ and Alerting  │              │          │             │       │         │
+│   │ System        │              │          │             │       │         │
+│ 4 │ Conduct       │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 7.6     │
+│   │ Security      │              │          │             │       │         │
+│   │ Audits and    │              │          │             │       │         │
+│   │ Compliance    │              │          │             │       │         │
+│   │ Checks        │              │          │             │       │         │
+└───┴───────────────┴──────────────┴──────────┴─────────────┴───────┴─────────┘
+── hang  Worker 2 never returns. Timeout, retries, then the fallback model. ───
+   0.01s  planner      start     attempt 1
+   3.34s  planner      ok        4 subtasks: Design the Rate Limiter 
+Architecture; Choose a Programming Language and Framework; Implement the Rate 
+Limiter Logic; Integrate with the Existing API
+   3.34s  worker#1     start     attempt 1: Design the Rate Limiter 
+Architecture
+   3.51s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   3.51s  worker#3     start     attempt 1: Implement the Rate Limiter Logic
+   3.68s  worker#4     start     attempt 1: Integrate with the Existing API
+   8.50s  worker#4     ok        1507 chars in 4.82s
+  13.08s  worker#3     ok        1427 chars in 9.57s
+  16.66s  worker#1     ok        1290 chars in 13.32s
+  33.35s  worker#2     timeout   no answer after 30s, attempt 1 cancelled
+  33.66s  worker#2     start     attempt 2: Choose a Programming Language and 
+Framework
+  63.67s  worker#2     timeout   no answer after 30s, attempt 2 cancelled
+  64.28s  worker#2     start     attempt 3: Choose a Programming Language and 
+Framework
+  94.30s  worker#2     timeout   no answer after 30s, attempt 3 cancelled
+  94.30s  worker#2     fallback  3 attempts failed; trying fallback model 
+qwen3:4b
+ 124.31s  worker#2     failed    fallback failed too (TimeoutError: ); 
+continuing without this subtask
+ 124.31s  judge        start     reviewing 4 answer(s)
+ 134.33s  judge        accept    worker#1 score 5/5: The answer provides a 
+clear and well-structured design for the rate limiter architecture, but 
+consider adding 
+ 134.33s  judge        accept    worker#3 score 5/5: The implementation is 
+correct and accurately describes the token bucket algorithm for rate limiting.
+ 134.33s  judge        accept    worker#4 score 5/5: Consider adding more 
+details about how the rate limiter will handle burst traffic and what the 
+threshold value
+ 134.34s  synthesizer  start     3 accepted, 0 rejected, 1 missing
+ 147.23s  synthesizer  ok        final answer ready (with known gaps)
+                           Subtasks (147.23s total)                            
+┌───┬───────────────┬──────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask       │ outcome      │ attempts │ model       │ judge │ seconds │
+├───┼───────────────┼──────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the    │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 13.3    │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Architecture  │              │          │             │       │         │
+│ 2 │ Choose a      │ FAILED:      │ 3        │             │ -     │ 0.0     │
+│   │ Programming   │ missing from │          │             │       │         │
+│   │ Language and  │ answer       │          │             │       │         │
+│   │ Framework     │              │          │             │       │         │
+│ 3 │ Implement the │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 9.6     │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Logic         │              │          │             │       │         │
+│ 4 │ Integrate     │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 4.8     │
+│   │ with the      │              │          │             │       │         │
+│   │ Existing API  │              │          │             │       │         │
+└───┴───────────────┴──────────────┴──────────┴─────────────┴───────┴─────────┘
+─ garbage  Worker 2 returns a confident off-topic answer. The judge should r… ─
+   0.01s  planner      start     attempt 1
+   3.56s  planner      ok        4 subtasks: Design the Rate Limiter 
+Architecture; Choose a Programming Language and Framework; Implement the Rate 
+Limiter Logic; Integrate with the Existing API and Test
+   3.56s  worker#1     start     attempt 1: Design the Rate Limiter 
+Architecture
+   3.73s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   3.73s  worker#2     ok        118 chars in 0.0s
+   3.73s  worker#3     start     attempt 1: Implement the Rate Limiter Logic
+   3.89s  worker#4     start     attempt 1: Integrate with the Existing API and
+Test
+   9.66s  worker#3     ok        1709 chars in 5.94s
+  13.39s  worker#1     ok        1395 chars in 9.83s
+  17.23s  worker#4     ok        1381 chars in 13.34s
+  17.23s  judge        start     reviewing 4 answer(s)
+  21.14s  judge        accept    worker#1 score 5/5: Consider adding more 
+technical details about the fair queuing algorithm and how it will be 
+implemented.
+  21.14s  judge        reject    worker#2 score 1/5: The answer is off-topic 
+and does not address the subtask of choosing a programming language and 
+framework for 
+  21.14s  judge        accept    worker#3 score 5/5: The implementation is 
+clear and well-structured, but consider adding comments to explain the logic 
+behind the 
+  21.14s  judge        accept    worker#4 score 5/5: Consider adding more 
+specific details about how you would handle edge cases, such as IP address 
+rotation or ra
+  21.14s  judge        rework    sending worker#2 back with feedback
+  21.14s  worker#2     start     attempt 1 (redo with judge feedback): Choose a
+Programming Language and Framework
+  24.35s  worker#2     ok        974 chars in 3.2s
+  24.35s  judge        start     reviewing 1 answer(s)
+  25.64s  judge        accept    worker#2 score 5/5: Consider adding a brief 
+explanation of how you chose Python over other languages, such as Java or C++.
+  25.64s  synthesizer  start     4 accepted, 0 rejected, 0 missing
+  40.79s  synthesizer  ok        final answer ready
+                            Subtasks (40.79s total)                            
+┌───┬───────────────┬──────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask       │ outcome      │ attempts │ model       │ judge │ seconds │
+├───┼───────────────┼──────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the    │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 9.8     │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Architecture  │              │          │             │       │         │
+│ 2 │ Choose a      │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 3.2     │
+│   │ Programming   │ after redo   │          │             │       │         │
+│   │ Language and  │              │          │             │       │         │
+│   │ Framework     │              │          │             │       │         │
+│ 3 │ Implement the │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 5.9     │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Logic         │              │          │             │       │         │
+│ 4 │ Integrate     │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 13.3    │
+│   │ with the      │              │          │             │       │         │
+│   │ Existing API  │              │          │             │       │         │
+│   │ and Test      │              │          │             │       │         │
+└───┴───────────────┴──────────────┴──────────┴─────────────┴───────┴─────────┘
+─ dead  Worker 2 and its fallback both fail. The run should finish and say w… ─
+   0.01s  planner      start     attempt 1
+   3.44s  planner      ok        4 subtasks: Design the Rate Limiter 
+Architecture; Choose a Programming Language and Framework; Implement the Rate 
+Limiter Logic; Integrate with the Existing API Infrastructure
+   3.45s  worker#1     start     attempt 1: Design the Rate Limiter 
+Architecture
+   3.64s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   3.64s  worker#2     error     AgentCrash: injected crash (attempt 1) -> 
+retrying (2 left)
+   3.64s  worker#3     start     attempt 1: Implement the Rate Limiter Logic
+   3.83s  worker#4     start     attempt 1: Integrate with the Existing API 
+Infrastructure
+   4.32s  worker#2     start     attempt 2: Choose a Programming Language and 
+Framework
+   4.32s  worker#2     error     AgentCrash: injected crash (attempt 2) -> 
+retrying (1 left)
+   4.94s  worker#2     start     attempt 3: Choose a Programming Language and 
+Framework
+   4.94s  worker#2     error     AgentCrash: injected crash (attempt 3)
+   4.94s  worker#2     fallback  3 attempts failed; trying fallback model 
+qwen3:4b
+   4.94s  worker#2     failed    fallback failed too (AgentCrash: injected 
+crash in the fallback model); continuing without this subtask
+   9.12s  worker#1     ok        1457 chars in 5.68s
+  13.50s  worker#4     ok        1266 chars in 9.67s
+  17.30s  worker#3     ok        1204 chars in 13.66s
+  17.30s  judge        start     reviewing 4 answer(s)
+  20.91s  judge        accept    worker#1 score 5/5: Consider adding more 
+details about the specific hashing algorithm and sliding window parameters used
+in the ra
+  20.91s  judge        accept    worker#3 score 5/5: The implementation is 
+clear and well-structured, but consider adding docstrings to explain the 
+purpose of each
+  20.91s  judge        accept    worker#4 score 5/5: Consider adding more 
+specific details about how the rate limiter will be configured and optimized 
+for the exis
+  20.91s  synthesizer  start     3 accepted, 0 rejected, 1 missing
+  29.85s  synthesizer  ok        final answer ready (with known gaps)
+                            Subtasks (29.84s total)                            
+┌───┬───────────────┬──────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask       │ outcome      │ attempts │ model       │ judge │ seconds │
+├───┼───────────────┼──────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design the    │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 5.7     │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Architecture  │              │          │             │       │         │
+│ 2 │ Choose a      │ FAILED:      │ 3        │             │ -     │ 0.0     │
+│   │ Programming   │ missing from │          │             │       │         │
+│   │ Language and  │ answer       │          │             │       │         │
+│   │ Framework     │              │          │             │       │         │
+│ 3 │ Implement the │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 13.7    │
+│   │ Rate Limiter  │              │          │             │       │         │
+│   │ Logic         │              │          │             │       │         │
+│ 4 │ Integrate     │ accepted     │ 1        │ llama3.2:3b │ 5/5   │ 9.7     │
+│   │ with the      │              │          │             │       │         │
+│   │ Existing API  │              │          │             │       │         │
+│   │ Infrastructu… │              │          │             │       │         │
+└───┴───────────────┴──────────────┴──────────┴─────────────┴───────┴─────────┘
+─ judge-down  The judge itself crashes. Answers should pass through marked a… ─
+   0.01s  planner      start     attempt 1
+   3.90s  planner      ok        4 subtasks: Design Rate Limiter Architecture; 
+Choose a Programming Language and Framework; Implement Rate Limiter Logic; 
+Integrate with API Gateway and Load Balancer
+   3.91s  worker#1     start     attempt 1: Design Rate Limiter Architecture
+   4.12s  worker#2     start     attempt 1: Choose a Programming Language and 
+Framework
+   4.30s  worker#3     start     attempt 1: Implement Rate Limiter Logic
+   4.52s  worker#4     start     attempt 1: Integrate with API Gateway and Load
+Balancer
+   8.81s  worker#1     ok        1287 chars in 4.91s
+  11.44s  worker#2     ok        946 chars in 7.32s
+  15.10s  worker#4     ok        1117 chars in 10.58s
+  19.47s  worker#3     ok        1231 chars in 15.17s
+  19.47s  judge        start     reviewing 4 answer(s)
+  19.48s  judge        error     AgentCrash: injected crash (attempt 1)
+  19.78s  judge        start     reviewing 4 answer(s), attempt 2
+  19.78s  judge        error     AgentCrash: injected crash (attempt 2)
+  20.38s  judge        start     reviewing 4 answer(s), attempt 3
+  20.38s  judge        error     AgentCrash: injected crash (attempt 3)
+  20.38s  judge        fallback  judge unavailable; answers pass through marked
+as not reviewed
+  20.38s  synthesizer  start     4 accepted, 0 rejected, 0 missing
+  33.86s  synthesizer  ok        final answer ready (with known gaps)
+                            Subtasks (33.86s total)                            
+┌───┬──────────────┬───────────────┬──────────┬─────────────┬───────┬─────────┐
+│ # │ subtask      │ outcome       │ attempts │ model       │ judge │ seconds │
+├───┼──────────────┼───────────────┼──────────┼─────────────┼───────┼─────────┤
+│ 1 │ Design Rate  │ passed        │ 1        │ llama3.2:3b │ -     │ 4.9     │
+│   │ Limiter      │ through, not  │          │             │       │         │
+│   │ Architecture │ reviewed      │          │             │       │         │
+│ 2 │ Choose a     │ passed        │ 1        │ llama3.2:3b │ -     │ 7.3     │
+│   │ Programming  │ through, not  │          │             │       │         │
+│   │ Language and │ reviewed      │          │             │       │         │
+│   │ Framework    │               │          │             │       │         │
+│ 3 │ Implement    │ passed        │ 1        │ llama3.2:3b │ -     │ 15.2    │
+│   │ Rate Limiter │ through, not  │          │             │       │         │
+│   │ Logic        │ reviewed      │          │             │       │         │
+│ 4 │ Integrate    │ passed        │ 1        │ llama3.2:3b │ -     │ 10.6    │
+│   │ with API     │ through, not  │          │             │       │         │
+│   │ Gateway and  │ reviewed      │          │             │       │         │
+│   │ Load         │               │          │             │       │         │
+│   │ Balancer     │               │          │             │       │         │
+└───┴──────────────┴───────────────┴──────────┴─────────────┴───────┴─────────┘
+
+                               Failure scenarios                               
+┌────────────┬─────────────┬─────────────────────┬──────────────────┬─────────┐
+│            │             │ worker 2 / judge    │                  │         │
+│ scenario   │ fault       │ outcome             │ answer delivered │ seconds │
+├────────────┼─────────────┼─────────────────────┼──────────────────┼─────────┤
+│ clean      │ -           │ accepted            │ yes              │ 36.91   │
+│ flaky      │ 2:flaky     │ recovered by retry  │ yes              │ 33.05   │
+│ crash      │ 2:crash     │ FAILED: missing     │ yes, gaps listed │ 53.19   │
+│            │             │ from answer         │                  │         │
+│ hang       │ 2:hang      │ FAILED: missing     │ yes, gaps listed │ 147.23  │
+│            │             │ from answer         │                  │         │
+│ garbage    │ 2:garbage   │ accepted after redo │ yes              │ 40.79   │
+│ dead       │ 2:dead      │ FAILED: missing     │ yes, gaps listed │ 29.84   │
+│            │             │ from answer         │                  │         │
+│ judge-down │ judge:crash │ passed through, not │ yes, gaps listed │ 33.86   │
+│            │             │ reviewed            │                  │         │
+└────────────┴─────────────┴─────────────────────┴──────────────────┴─────────┘
