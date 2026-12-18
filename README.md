@@ -2,7 +2,7 @@
 
 <img src="docs/banner.png" alt="Plan. Work in parallel. Judge. Survive failure. A multi-agent pipeline where any agent can be broken on purpose." width="100%">
 
-<br><br>
+<br>
 
 [![CI](https://github.com/ChetanYarlagadda/langgraph-plan-parallel-judge/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanYarlagadda/langgraph-plan-parallel-judge/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.13-1b1b1f?style=flat-square&logo=python&logoColor=white)
